@@ -1,6 +1,6 @@
 # ProInsight Management System - downloads
 
-Latest version: **10.0.16**
+Latest version: **10.0.17**
 
 | Platform | Download |
 |---|---|
